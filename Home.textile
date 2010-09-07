@@ -1,1 +1,12 @@
-Welcome to the blackbook wiki!
+*00000book, an open database for Graffiti Markup Language (GML) files*
+
+Graffiti Markup Language (GML) is an XML-based format for capturing and replaying the motion data from a graffiti writer. 000000book.com (blackbook) is a Ruby on Rails application for uploading & downloading files from apps from GML-compliant applications like Graffiti Analysis, LASER Tag and the EyeWriter. 
+
+Current applications using GML: http://000000book.com/apps
+
+April 2010 stats
+!http://jamiedubs.com/fuckflickr/data/000book-stats-august-2010.jpg!
+
+* "Sample GML Playback Code (C++, Processing, Javascript, Flash, PHP, Python, Ruby)":sample-code
+* "How to upload GML to 000000book":upload-to-000000book -- 
+* "How to download GML from 000000book":upload-to-000000book -- it's even easier, just add .gml to most pages
