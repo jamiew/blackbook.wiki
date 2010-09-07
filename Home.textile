@@ -1,18 +1,17 @@
-*00000book, an open database for Graffiti Markup Language (GML) files*
+h2. 00000book, an open database for Graffiti Markup Language (GML) files
 
-Graffiti Markup Language (GML) is an XML-based format for capturing and replaying the motion data from a graffiti writer. 000000book.com (blackbook) is a Ruby on Rails application for uploading & downloading files from apps from GML-compliant applications like Graffiti Analysis, LASER Tag and the EyeWriter. 
+A Ruby on Rails application for uploading & downloading .gml files from GML-compliant graffiti applications
 
 Current applications using GML: http://000000book.com/apps
 
-April 2010 stats
 !http://jamiedubs.com/fuckflickr/data/000book-stats-august-2010.jpg!
 
 * "Sample GML Playback Code (C++, Processing, Javascript, Flash, PHP, Python, Ruby)":sample-code
 * "How to upload GML to 000000book":upload-to-000000book -- 
 * "How to download GML from 000000book":upload-to-000000book -- it's even easier, just add .gml to most pages
 
-<p><object width="848" height="477"><param name="allowfullscreen" value="true" /><param name="allowscriptaccess" value="always" /><param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=14098101&amp;server=vimeo.com&amp;show_title=0&amp;show_byline=0&amp;show_portrait=0&amp;color=000000&amp;fullscreen=1&amp;autoplay=0&amp;loop=0" /><param name="wmode" value="transparent" /><embed src="http://vimeo.com/moogaloop.swf?clip_id=14098101&amp;server=vimeo.com&amp;show_title=0&amp;show_byline=0&amp;show_portrait=0&amp;color=000000&amp;fullscreen=1&amp;autoplay=0&amp;loop=0" type="application/x-shockwave-flash" allowfullscreen="true" allowscriptaccess="always" width="848" height="477" wmode="transparent"></embed></object></p> 
+h2. What is GML?
 
-<p><strong>Overview:</strong><br /> 
-Graffiti Markup Language (.gml) is a universal, XML based, open file format designed to store graffiti motion data (x and y coordinates and time). The format is designed to maximize readability and ease of implementation, even for hobbyist programmers, artists and graffiti writers. Popular applications currently implementing GML include <a href="http://graffitianalysis.com/">Graffiti Analysis</a> and <a href="http://eyewriter.org">EyeWriter</a>. Beyond storing data, a main goal of GML is to spark interest surrounding the importance (and fun) of open data and introduce open source collaborations to new communities. GML is intended to be a simple bridge between ink and code, promoting collaborations between graffiti writers and hackers. GML is today&#8217;s new digital standard for tomorrow&#8217;s vandals.</p> 
-<p><a href="http://www.graffitimarkuplanguage.com/challenges/gml-field-recorder-challenge/"><img src="http://ni9e.com/photos/data/gml/challenge-logo.jpg" border=none /></a></p> 
+Graffiti Markup Language (.gml) is a universal, XML based, open file format designed to store graffiti motion data (x and y coordinates and time). The format is designed to maximize readability and ease of implementation, even for hobbyist programmers, artists and graffiti writers. Popular applications currently implementing GML include <a href="http://graffitianalysis.com/">Graffiti Analysis</a> and <a href="http://eyewriter.org">EyeWriter</a>. Beyond storing data, a main goal of GML is to spark interest surrounding the importance (and fun) of open data and introduce open source collaborations to new communities. GML is intended to be a simple bridge between ink and code, promoting collaborations between graffiti writers and hackers. GML is today’s new digital standard for tomorrow’s vandals.</p> 
+
+<a href="http://www.graffitimarkuplanguage.com/challenges/gml-field-recorder-challenge/"><img src="http://ni9e.com/photos/data/gml/challenge-logo.jpg" border=none /></a></p> 
