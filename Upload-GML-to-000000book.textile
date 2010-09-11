@@ -2,10 +2,22 @@ h1. Uploading GML to 000000book.com
 
 Sending your application's GML data to blackbook is simple, and authenticating or registering your app is optional
 
-Send an HTTP POST request to http://000000book.com/data with a data payload containing:
+Send an HTTP POST request to <code>http://000000book.com/data</code> with a data payload containing:
 
 * gml (text)* -- the complete GML data. this will be validated for required GML fields, e.g. at least one x/y point -- see [[GML Minimum Specs]] -- maximum functional size is approx. 1MB
 * application (string)* -- the name of your application; required, should be unique
+
+h2. Sample
+
+If you are on Mac OS or Linux you can test uploading GML just using `curl`:
+
+<pre>
+curl -A curlwriter -d application=curlwriter&gml="<gml><stroke><pt><x>1</x><y>1</y><t>1</t></pt></stroke></gml>" http://000000book.com/data
+</pre>
+
+* -A = specify a user-agent
+* -d = the POST data to send – just need 'application' & 'gml'
+
 
 h2. Optional Fields
 
@@ -13,7 +25,7 @@ The following fields can be specified either in the GML *or* via HTTP POST to #0
 
 * keywords (string) [comma-separated list of keywords ('tags', not to be confused w/ graf tags)]
 * location (string) [name like 'NYC', lat/long coordinates, or even a URL]
-* uniqueKey (string) [a unique device id for device pairing, e.g. iPhone UUID or computer MAC address] (*NOTE: currently *must* be in the GML, not accepted via POST)
+* uniqueKey (string) [a unique device id for device pairing, e.g. iPhone UUID or computer MAC address] (*NOTE*: currently this field *must* be in the GML, it is not accepted via POST)
 * username (string) [a 000000book user's login]
 * author (string) [the person who was actually writing]
 
