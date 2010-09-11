@@ -3,6 +3,8 @@ h2. C++ (openFrameworks)
 * "Graffiti Analysis":http://graffitianalysis.com/downloads/ by Evan Roth & Chris Sugrue
 * "LASER Tag":http://muonics.net/blog/index.php?postid=26 by Theo Watson & Zach Lieberman
 * "EyeWriter":http://eyewriter.org by all of the above + Tony Quan (Tempt1) & James Powderly
+* "DustTag":http://graffitianalysis.com/iphone/
+* "FatTag Deluxe":http://fffff.at/fattag-deluxe-katsu-edition/
 
 h2. Javascript
 
@@ -23,11 +25,6 @@ h2. Flash (ActionScript)
 * "000book Flash Player":http://github.com/jamiew/gml-flashplayer by Todd Vanderlin - embeddable player with time-scrubbing
 * "3D Stylized Graffiti Rendering":http://kode80.com/2010/01/08/stylized-graffiti-rendering/ by Ben Hopkins (kode80) - AS3
 * "Okr":http://toki-woki.net/p/Okr/ by TokiWoki - w/ drips, stroke controls & more
-
-h2. iPhone (Objective-C)
-
-* "DustTag":http://graffitianalysis.com/iphone/
-* "FatTag Deluxe":http://fffff.at/fattag-deluxe-katsu-edition/
 
 h2. Python
 
