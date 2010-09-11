@@ -1,0 +1,46 @@
+h2. C++ (openFrameworks) 
+
+* "Graffiti Analysis":http://graffitianalysis.com/downloads/ by Evan Roth & Chris Sugrue
+* "LASER Tag":http://muonics.net/blog/index.php?postid=26 by Theo Watson & Zach Lieberman
+* "EyeWriter":http://eyewriter.org by all of the above + Tony Quan (Tempt1) & James Powderly
+
+h2. Javascript
+
+* "Canvasplayer":http://jamiedubs.com/canvasplayer with Processing.js by Jamie Wilkinson
+* "SVG-WOW Graffitis":http://svg-wow.org/graffitis/graffitis.xhtml by Vincent Hardy
+* "GML Canvas Recorder":http://codingwithattitude.net/gml/gml-drawer.html (capture) by Laurent Van Basseliere
+* "Webmarker":http://webmarker.me - Firefox browser addon by Tobias Leingruber, Jamie Wilkinson & Greg Leuch (capture & playback)
+
+h2. Processing (Java)
+
+* "Obama GML Playa":http://graffitimarkuplanguage.com/obama-gml-playa/ by Golan Levin & Jerome St Clair
+* "GML4U":http://wiki.github.com/01010101/GML4U/ - a complete GML processing library by Jerome St Clair
+* "Graffiti Viscosity":http://www.pixelnerve.com/v/2010/09/07/gml-viscosity/ by Victor Martins
+* "Robotagger GML->DXF converter":http://fffff.at/files/2010/01/GML_to_DXF-100109a.zip by Golan Levin
+
+h2. Flash (ActionScript)
+
+* "000book Flash Player":http://github.com/jamiew/gml-flashplayer by Todd Vanderlin - embeddable player with time-scrubbing
+* "3D Stylized Graffiti Rendering":http://kode80.com/2010/01/08/stylized-graffiti-rendering/ by Ben Hopkins (kode80) - AS3
+* "Okr":http://toki-woki.net/p/Okr/ by TokiWoki - w/ drips, stroke controls & more
+
+h2. iPhone (Objective-C)
+
+* "DustTag":http://graffitianalysis.com/iphone/
+* "FatTag Deluxe":http://fffff.at/fattag-deluxe-katsu-edition/
+
+h2. Python
+
+* "GMLImageRenderer":http://github.com/myildirim/GMLImageRenderer 
+
+h2. PHP
+
+* "Graffitar":http://www.graffitimarkuplanguage.com/graffitar/ (also uses SVG)
+
+h2. Multi-platform...
+
+* "Capturing FLOW":http://code.google.com/p/capturing-flow/ is a GML-compatible capture lib for ActionScript, Processing, OpenFrameworks, *and* CINDER
+
+h2. Your Code Here!!
+
+Edit this page or shoot me an email! "info@000000book.com":mailto:info@000000book.com

@@ -1,3 +1,0 @@
-* Graffiti Analysis
-* Canvasplayer
-* ...
