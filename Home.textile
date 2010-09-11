@@ -1,4 +1,6 @@
-h2. 00000book, an open database for Graffiti Markup Language (GML) files
+*ATTN*: these docs are a work-in-progress port of the original API docs, http://jamiedubs.com/wikis/blackbook
+
+h1. 00000book, an open database for Graffiti Markup Language (GML) files
 
 A Ruby on Rails application for uploading & downloading .gml files from GML-compliant graffiti applications
 
