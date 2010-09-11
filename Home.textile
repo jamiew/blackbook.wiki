@@ -4,16 +4,31 @@ h1. 00000book, an open database for Graffiti Markup Language (GML) files
 
 A Ruby on Rails application for uploading & downloading .gml files from GML-compliant graffiti applications
 
-Current applications using GML: http://000000book.com/apps
+List of current applications using GML: "http://000000book.com/apps":http://000000book.com/apps
 
-!http://jamiedubs.com/fuckflickr/data/000book-stats-august-2010.jpg!
+*000book API Basics...*
+* "Drawing GML - Sample Playback Code":sample-code (C++, Processing, Javascript, Flash, PHP, Python, Ruby)
+** [[Drawing GML with Javascript & JSON]]
+* [[Downloading GML]]
+* [[Upload GML to 000000book]]
 
-* "Sample GML Playback Code (C++, Processing, Javascript, Flash, PHP, Python, Ruby)":sample-code
-* "How to upload GML to 000000book":upload-to-000000book -- 
-* "How to download GML from 000000book":upload-to-000000book -- it's even easier, just add .gml to most pages
+*Advanced...*
+* [[Device Pairing]] -- using uniqueKeys to link your app's uploads with a 000book user
+* [[Minimum GML Spec]] -- and workings of the "GML Syntax Validator":http://000000book.com/validator
+* "Official GML 1.0 Spec":http://graffitimarkuplanguage.com
+
+*GML Community Links...*
+* "GML Mailing List":http://groups.google.com/group/graffiti-markup-language
+* "#fatlab IRC":http://fffff.at/irc -- "irc://irc.freenode.net/#fatlab":irc://irc.freenode.net/#fatlab
+* "GraffitiMarkupLanguage.com":http://graffitimarkuplanguage.com
+* "GML Project Wishlist!!":http://graffitimarkuplanguage.com/wishlist
 
 h2. What is GML?
 
+!http://fffff.at/fuckflickr/data/000000book/web/000000book-handshake.jpg!
+
 Graffiti Markup Language (.gml) is a universal, XML based, open file format designed to store graffiti motion data (x and y coordinates and time). The format is designed to maximize readability and ease of implementation, even for hobbyist programmers, artists and graffiti writers. Popular applications currently implementing GML include <a href="http://graffitianalysis.com/">Graffiti Analysis</a> and <a href="http://eyewriter.org">EyeWriter</a>. Beyond storing data, a main goal of GML is to spark interest surrounding the importance (and fun) of open data and introduce open source collaborations to new communities. GML is intended to be a simple bridge between ink and code, promoting collaborations between graffiti writers and hackers. GML is today’s new digital standard for tomorrow’s vandals.</p> 
 
-"!http://ni9e.com/photos/data/gml/challenge-logo.jpg!":http://www.graffitimarkuplanguage.com/challenges/gml-field-recorder-challenge/
+h2. Stats
+
+!http://jamiedubs.com/fuckflickr/data/000book-stats-august-2010.jpg!
