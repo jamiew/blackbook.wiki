@@ -1,0 +1,13 @@
+h1. Downloading GML
+
+* every tag page contains a handy 'Download GML' button
+* or simply append ".gml" to the URL of any Blackbook data page, e.g. <code>http://000000book.com/data/154.gml</code>
+* you can also download in other formats -- .json includes the full GML as JSON, and .xml (for metadata-only) -- for more on JSON (GSON!) see [[Drawing GML with Javascript & JSON]]
+
+h2. Other handy API access points
+
+* latest tag uploaded site-wide: <code>curl http://000000book.com/latest.gml</code>
+* random tag: <code>curl http://000000book.com/random.gml</code>
+
+* latest tag by user "tempt1": <code>curl http://000000book.com/tempt1/latest.gml</code>
+* latest from application "eyewriter": <code>curl http://000000book.com/latest.gml?application=eyewriter</code>
