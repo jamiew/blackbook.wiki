@@ -1,4 +1,4 @@
-*ATTN*: these docs are a work-in-progress port of the "original API docs": http://jamiedubs.com/wikis/blackbook -- they are incomplete for the time being
+*ATTN*: these docs are a work-in-progress port of the "original API docs":http://jamiedubs.com/wikis/blackbook -- they are incomplete for the time being
 
 h1. 00000book, an open database for Graffiti Markup Language (GML) files
 
