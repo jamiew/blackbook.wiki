@@ -16,7 +16,7 @@ h2. Processing (Java)
 * "Obama GML Playa":http://graffitimarkuplanguage.com/obama-gml-playa/ by Golan Levin & Jerome St Clair
 * "GML4U":http://wiki.github.com/01010101/GML4U/ - a complete GML processing library by Jerome St Clair
 * "Graffiti Viscosity":http://www.pixelnerve.com/v/2010/09/07/gml-viscosity/ by Victor Martins
-* "Robotagger GML->DXF converter":http://fffff.at/files/2010/01/GML_to_DXF-100109a.zip by Golan Levin
+* "Robotagger GML&rarr;DXF converter":http://fffff.at/files/2010/01/GML_to_DXF-100109a.zip by Golan Levin
 
 h2. Flash (ActionScript)
 
