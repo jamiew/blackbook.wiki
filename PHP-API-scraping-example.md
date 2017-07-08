@@ -2,7 +2,7 @@ PHP 000book crawler + totally basic GML parser by Filipe Cruz
 "ps / TPOLM"
 http://tpolm.org/~ps/
 
-<code>
+```
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/1999/REC-html401-19991224/loose.dtd">
 <HTML>
 <HEAD>
@@ -91,4 +91,4 @@ for ($i = $_GET['startid']; $i < $_GET['endid']; $i++)
 if ($dbl) mysql_close($dbl);
 
 ?>
-</code>
+```
