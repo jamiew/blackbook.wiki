@@ -11,9 +11,10 @@ List of current applications using GML: "http://000000book.com/apps":http://0000
 * [[Upload GML to 000000book]]
 
 *Advanced...*
-* [[Device Pairing]] -- using uniqueKeys to link your app's uploads with a 000book user
-* [[Minimum GML Spec]] -- and workings of the "GML Syntax Validator":http://000000book.com/validator
+
 * "Official GML 1.0 Spec":http://graffitimarkuplanguage.com
+* "GML Syntax Validator":http://000000book.com/validator
+* [[Device Pairing]] -- using uniqueKeys to link your app's uploads with a 000book user
 
 *GML Community Links...*
 * "GML Mailing List":http://groups.google.com/group/graffiti-markup-language
