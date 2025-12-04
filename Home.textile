@@ -5,10 +5,15 @@ A Ruby on Rails application for uploading & downloading .gml files from GML-comp
 List of current applications using GML: "http://000000book.com/apps":http://000000book.com/apps
 
 *000book API Basics...*
-* [[Drawing GML - Sample Playback Code]] (C++, Processing, Javascript, Flash, PHP, Python, Ruby)
-** [[Drawing GML with Javascript & JSON]]
+
+Read/writing GML data from API:
 * [[Downloading GML]]
 * [[Upload GML to 000000book]]
+
+Sample code for how to render GML:
+* [[Drawing GML - Sample Playback Code]] (C++, Processing, Javascript, Flash, PHP, Python, Ruby)
+* [[Drawing GML with Javascript & JSON]]
+
 
 *Advanced...*
 
